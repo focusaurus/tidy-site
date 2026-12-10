@@ -3,3 +3,7 @@
 
 @layer site {
 }
+
+.demo-float {
+   @include float(right);
+}

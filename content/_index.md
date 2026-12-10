@@ -104,8 +104,8 @@ Code: {{ <github path="templates/components/youtube.html" /> }} and {{ <github p
 
 ## Image Float Option
 
-<div class="demo-float">
-<img src="https://picsum.photos/seed/103/320/350">
+<div>
+<img src="https://picsum.photos/seed/103/320/350" class="demo-float">
 <p>Just for funzies, we can do a responsive image float, too. This starts mobile-first as single column, but on bigger screens the image floats on the right. SASS has a nice way to parameterize this mixin for left and right floats. I should also note that this is the <em>ONLY</em> use of CSS media query breakpoints I use on this site.</p>
 </div>
 
