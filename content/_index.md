@@ -76,15 +76,15 @@ We set `max-width: 100%` on the multimedia tags like `img`, `svg`, and `canvas` 
 
 Here's a 1200px image to demonstrate.
 
-![](https://loremflickr.com/1200/1200/orchestra)
+![](https://picsum.photos/seed/101/1200/1200)
 
 And here's a narrow image with an image tag as a direct child of our section container that should be centered.
 
-<img src="https://loremflickr.com/290/290/orchestra?lock=209">
+<img src="https://picsum.photos/seed/209/290/290">
 
 To handle markdown unfortunately wrapping images in paragraph tags, we need some additional styles to center this narrow image.
 
-![](https://loremflickr.com/295/295/orchestra)
+![](https://picsum.photos/seed/102/295/295)
 
 ## Layout for videos
 
@@ -105,7 +105,7 @@ Code: {{ <github path="templates/components/youtube.html" /> }} and {{ <github p
 ## Image Float Option
 
 <div class="demo-float">
-<img src="https://loremflickr.com/320/350/orchestra">
+<img src="https://picsum.photos/seed/103/320/350">
 <p>Just for funzies, we can do a responsive image float, too. This starts mobile-first as single column, but on bigger screens the image floats on the right. SASS has a nice way to parameterize this mixin for left and right floats. I should also note that this is the <em>ONLY</em> use of CSS media query breakpoints I use on this site.</p>
 </div>
 
@@ -125,15 +125,15 @@ So far our content has been pretty table-stakes stuff you must address to have a
 </section>
 
 <section class="gallery">
-<img src="https://loremflickr.com/400/300/orchestra?lock=201">
-<img src="https://loremflickr.com/800/600/orchestra?lock=202">
-<img src="https://loremflickr.com/400/300/orchestra?lock=203">
-<img src="https://loremflickr.com/600/450/orchestra?lock=204">
-<img src="https://loremflickr.com/800/600/orchestra?lock=205">
-<img src="https://loremflickr.com/600/450/orchestra?lock=206">
-<img src="https://loremflickr.com/400/300/orchestra?lock=207">
-<img src="https://loremflickr.com/600/450/orchestra?lock=208">
-<img src="https://loremflickr.com/800/600/orchestra?lock=209">
+<img src="https://picsum.photos/seed/201/400/300">
+<img src="https://picsum.photos/seed/202/800/600">
+<img src="https://picsum.photos/seed/203/400/300">
+<img src="https://picsum.photos/seed/204/600/450">
+<img src="https://picsum.photos/seed/205/800/600">
+<img src="https://picsum.photos/seed/206/600/450">
+<img src="https://picsum.photos/seed/207/400/300">
+<img src="https://picsum.photos/seed/208/600/450">
+<img src="https://picsum.photos/seed/209/800/600">
 </section>
 
 <section class="grid">
