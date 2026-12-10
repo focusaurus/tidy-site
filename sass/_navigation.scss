@@ -56,6 +56,9 @@ $big: 48px;
       &:hover {
         background-color: $brand-blue;
       }
+      &.current {
+        font-weight: bold;
+      }
     }
 
     &.open {
