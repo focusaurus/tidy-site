@@ -10,10 +10,10 @@ description = "Sample responsive static web site with clean HTML and CSS"
 # Whether to build a search index to be used later on by a JavaScript library
 build_search_index = false
 
-[markdown]
-# Whether to do syntax highlighting
-# Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
-highlight_code = true
+[markdown.highlighting]
+# Setting a theme enables syntax highlighting of code blocks (colors inlined).
+# See https://www.getzola.org/documentation/content/syntax-highlighting/
+theme = "github-dark"
 
 [extra]
 # Put all your custom variables here

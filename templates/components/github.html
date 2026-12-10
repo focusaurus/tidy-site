@@ -1,0 +1,4 @@
+{# Usage: {{ <github path="sass/_colors.scss" /> }} #}
+{% component github(path) -%}
+<a class="github" href="https://github.com/focusaurus/tidy-site/blob/main/{{ path }}" target="_blank">{{ path }}</a>
+{%- endcomponent github %}

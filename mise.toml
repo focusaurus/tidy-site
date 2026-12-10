@@ -1,0 +1,13 @@
+min_version = "2026.12.2"
+
+[tools]
+# Keep in sync with shalzz/zola-deploy-action version in .github/workflows/main.yml
+zola = "0.23.6"
+
+[tasks.build]
+description = "Build the static site into public/"
+run = "zola build"
+
+[tasks.serve]
+description = "Serve the site locally with live reload"
+run = "zola serve"
