@@ -1,5 +1,5 @@
-@import "colors";
-@import "core-layout";
+@use "colors" as *;
+@use "core-layout" as *;
 
 @layer site {
 }

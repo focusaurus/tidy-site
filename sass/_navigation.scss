@@ -1,5 +1,5 @@
-@import "core-layout";
-@import "colors";
+@use "core-layout" as *;
+@use "colors" as *;
 
 $big: 48px;
 

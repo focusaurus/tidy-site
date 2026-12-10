@@ -1,4 +1,4 @@
-@import "core-layout";
+@use "core-layout" as *;
 
 @layer site {
   p {
