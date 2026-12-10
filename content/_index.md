@@ -11,10 +11,10 @@ This site serves to demonstrate how I set up a fairly minimal static website tha
 ## Tech Stack
 
 * [zola](https://getzola.org) static site generator
-  * Uses nice [tera](https://tera.netlify.app/) templates
+  * Uses nice [tera 2](https://keats.github.io/tera/) templates
     * I like the inheritence and block override mechanism
     * Useful filters
-  * shortcodes a la WordPress are great
+  * [tera 2 components](https://keats.github.io/tera/#components) are great, and work in markdown content too
   * It's in rust and I'm biased toward rust
 * [SCSS](https://sass-lang.com/) for CSS nesting and processing
 * [markdown](https://www.markdownguide.org/) for simple text content markup
@@ -88,7 +88,7 @@ To handle markdown unfortunately wrapping images in paragraph tags, we need some
 
 ## Layout for videos
 
-One thing that I love from zola is that markdown content can use [tera components](https://keats.github.io/tera/#components), so to embed a video in a markdown file, I just need <code>&lt;youtube id="FEnRpy9Xfes" orientation="landscape" /&gt;</code> inside a tera expression. So tidy! This also comes in completely essential in terms of DRY when you have dozens of these sprinkled across your site's content and you decide you want to tweak the HTML markup for them. Life saver.
+One thing that I love from zola is that markdown content can use [tera 2 components](https://keats.github.io/tera/#components), so to embed a video in a markdown file, I just need <code>&lt;youtube id="FEnRpy9Xfes" orientation="landscape" /&gt;</code> inside a tera expression. So tidy! This also comes in completely essential in terms of DRY when you have dozens of these sprinkled across your site's content and you decide you want to tweak the HTML markup for them. Life saver.
 
 We handle youtube iframe tags in an elegant and responsive way with the relatively new CSS `aspect-ratio` property.
 
